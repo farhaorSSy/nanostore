@@ -1,0 +1,25 @@
+{
+    "name": "Briana Weiss",
+    "age": 56,
+    "address": {
+        "street": "Spencer Point",
+        "city": "West Crystal",
+        "state": "Maine",
+        "zip": "67399"
+    },
+    "contact": {
+        "phone": "001-679-634-2624x713",
+        "servicePhone": "800096789"
+    },
+    "birthday": "1969-12-05",
+    "ip": "30.148.80.204",
+    "foo": "bar",
+    "profile": {
+        "about": "View floor walk still. Body dark magazine major who hand. Step affect raise she others while prevent.",
+        "bio": "Least nothing ground receive half.\nEveryone whether approach receive. Approach back great enjoy including close environment evidence. Success performance local order catch environment peace."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
