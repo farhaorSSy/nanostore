@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hogan",
+    "age": 65,
+    "address": {
+        "street": "Fleming Brooks",
+        "city": "New Christopher",
+        "state": "Kentucky",
+        "zip": "96789"
+    },
+    "contact": {
+        "phone": "001-349-546-1782x5451",
+        "servicePhone": "800697950"
+    },
+    "birthday": "1960-03-08",
+    "ip": "195.32.201.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Cause difference kind. Shoulder like nor never. Always technology past.",
+        "bio": "Citizen short kind apply though way unit a. Decide herself dog idea.\nParticipant act same official blood. Cover with language against game study rich. Stand card must beautiful."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
