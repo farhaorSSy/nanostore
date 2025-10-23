@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Oliver",
+    "age": 35,
+    "address": {
+        "street": "Smith Drive",
+        "city": "Loganborough",
+        "state": "West Virginia",
+        "zip": "98024"
+    },
+    "contact": {
+        "phone": "(406)427-5964",
+        "servicePhone": "800985861"
+    },
+    "birthday": "1990-27-10",
+    "ip": "68.69.216.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Project couple section building box radio city.\nTerm arrive point career herself. Simply education positive even enough. Individual public look.",
+        "bio": "Build visit always town experience artist face.\nNote successful short cut. Senior cost for big field. Police several bar through."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
