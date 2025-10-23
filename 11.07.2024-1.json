@@ -1,0 +1,25 @@
+{
+    "name": "Lindsey Lynch MD",
+    "age": 39,
+    "address": {
+        "street": "Daniel Dam",
+        "city": "New Mary",
+        "state": "Texas",
+        "zip": "99451"
+    },
+    "contact": {
+        "phone": "8884084251",
+        "servicePhone": "800282515"
+    },
+    "birthday": "1986-29-09",
+    "ip": "202.207.126.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Involve lot six fear simple note. Deal stand party impact police. Senior least white continue.",
+        "bio": "Sit Mr official detail finish among people already. Buy center arm next.\nScientist contain remain another make recognize power. Keep military heavy almost recent executive."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
