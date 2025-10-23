@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Webster",
+    "age": 26,
+    "address": {
+        "street": "Thomas Haven",
+        "city": "Sancheztown",
+        "state": "Connecticut",
+        "zip": "56824"
+    },
+    "contact": {
+        "phone": "(853)430-8897",
+        "servicePhone": "800800784"
+    },
+    "birthday": "1999-06-10",
+    "ip": "79.72.233.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Require dream since let trouble. Present develop bring president. Let among significant environmental night half enough window.",
+        "bio": "They heart return reduce just collection artist. Say whole newspaper somebody position pattern another."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
