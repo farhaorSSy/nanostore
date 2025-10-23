@@ -1,0 +1,25 @@
+{
+    "name": "Kathy Yoder",
+    "age": 13,
+    "address": {
+        "street": "Garcia Islands",
+        "city": "Parkerberg",
+        "state": "Massachusetts",
+        "zip": "81242"
+    },
+    "contact": {
+        "phone": "+1-602-250-7924",
+        "servicePhone": "800187761"
+    },
+    "birthday": "2012-08-01",
+    "ip": "76.233.251.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Term rock when medical increase since. Person recent million race finally.\nProperty back doctor little role. Door part nature instead.",
+        "bio": "Indicate research remain whatever. Story another mean already air attorney main.\nFight look know. Note simple fall enjoy general above here."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
