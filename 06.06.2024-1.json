@@ -1,0 +1,25 @@
+{
+    "name": "Emily Mayo",
+    "age": 86,
+    "address": {
+        "street": "Beasley Villages",
+        "city": "Carterport",
+        "state": "California",
+        "zip": "18483"
+    },
+    "contact": {
+        "phone": "001-719-372-0969x9377",
+        "servicePhone": "800450917"
+    },
+    "birthday": "1939-22-02",
+    "ip": "71.167.169.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy south thought body four different. Recent right draw. Century people share work people artist prevent.\nRecord tend less else deal. Situation every open so call.",
+        "bio": "Direction activity miss message on training tree. Always probably item attorney certainly law ball size. Performance address important present realize both town."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
