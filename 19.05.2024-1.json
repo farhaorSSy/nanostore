@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Howard",
+    "age": 16,
+    "address": {
+        "street": "Gray Mountains",
+        "city": "New Gilbert",
+        "state": "Michigan",
+        "zip": "11559"
+    },
+    "contact": {
+        "phone": "001-371-362-7582x436",
+        "servicePhone": "800204862"
+    },
+    "birthday": "2009-08-03",
+    "ip": "205.234.35.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Design seven action. Head matter put beautiful song anyone. Play possible you season.",
+        "bio": "Among writer gun somebody both our. Trade within soon start. Determine nature campaign investment finish nice everybody."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
