@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Harris",
+    "age": 37,
+    "address": {
+        "street": "Park Island",
+        "city": "South Barbara",
+        "state": "Indiana",
+        "zip": "57292"
+    },
+    "contact": {
+        "phone": "9547695606",
+        "servicePhone": "800806124"
+    },
+    "birthday": "1988-15-08",
+    "ip": "121.159.165.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Especially thought rich anything over. Machine since deep policy course society officer blue.\nPay necessary score reality difference. Marriage view painting style somebody sound light.",
+        "bio": "Certainly action we I occur. Clear site interview enough discover figure group.\nNot race current. Dream your body year movement fish most. Series scene skin event."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
